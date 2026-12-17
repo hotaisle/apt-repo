@@ -1,4 +1,20 @@
 Package: hotaisle
+Version: 3.0.1
+Architecture: armhf
+Maintainer: Hot Aisle <hello@hotaisle.ai>
+Installed-Size: 11712
+Homepage: https://github.com/hotaisle/hotaisle-cli
+Priority: optional
+Section: default
+Filename: pool/main/h/hotaisle/hotaisle_3.0.1_armhf.deb
+Size: 4694398
+SHA512: f70020c2814107ddea3f3015600fbd592e41dbba88b293115629d533b4a508274ad27efcbf60897060d47f435c02f95b225b1efc0f0e1538a923bacd82a8021f
+SHA256: a337ea648bcd0aec67dd469330d29e5a4bbda02b4edcd4dcd5d87cf7ab25f3c6
+SHA1: 547e7bfd8e429288e166182894f6250bb9f6223c
+MD5sum: eecb84eb21fec29f2c2fa07089e1e0d7
+Description: Hot Aisle CLI
+
+Package: hotaisle
 Version: 3.0.0
 Architecture: armhf
 Maintainer: Hot Aisle <hello@hotaisle.ai>
@@ -140,21 +156,5 @@ SHA512: 8ab60e0fd26486d5c41addf0c620873b4ecf0fe2944b4c0616d1c5d61d073e4c5c12cd4d
 SHA256: 25b544594a865e0210a683125d1b94d86a0b72278f66633cedd8e8b0877e37e3
 SHA1: 88904b9108b01a8b515d5aa3340623dab0c5d541
 MD5sum: 083596e97230a1037f6519d414a5f357
-Description: Hot Aisle CLI
-
-Package: hotaisle
-Version: 0.10.4
-Architecture: armhf
-Maintainer: Hot Aisle <hello@hotaisle.ai>
-Installed-Size: 8448
-Homepage: https://github.com/hotaisle/hotaisle-cli
-Priority: optional
-Section: default
-Filename: pool/main/h/hotaisle/hotaisle_0.10.4_armhf.deb
-Size: 3537208
-SHA512: 1ce7fc2f9fbea6bbc1b5b7e9dd5a68f57c74c8a065107faf9501710782b9603533cc093d19b3c218b94c04a44a2ba0e428f6f3d12b1a22f59c8757b8c4adc805
-SHA256: 1bb4d89673f75396659738284500f7dbc3ca90e046a914b189357fe78e08372a
-SHA1: 55b6c3fdbc6e2dcbbc314cf404b08937fef96ba3
-MD5sum: 6f1693ecf5feb81c51133d915116be48
 Description: Hot Aisle CLI
 
