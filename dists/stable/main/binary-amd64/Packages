@@ -1,3 +1,35 @@
+Package: apt-repo-keyring
+Version: 1:2026-01-23.215251
+Architecture: all
+Maintainer: apt-repo-action@hotaisle
+Installed-Size: 2
+Homepage: https://github.com/hotaisle/hotaisle-cli
+Priority: optional
+Section: misc
+Filename: pool/main/a/apt-repo-keyring/apt-repo-keyring_2026-01-23.215251_all.deb
+Size: 3030
+SHA512: 1543269563ea9b69195d5cdf39ed93fa529ccac9a0602925ea1f41091b2d73723e32b00b0dfb36bce4594581797278fd6c47e50ea68ca98030d3c8b9acd1f43c
+SHA256: 853dd16294375297442ad9e6b8bbb6a20e786b24400ca2e4aef801caa89aae16
+SHA1: b84407e89879b3a9f84abf38e80a339ff52b1528
+MD5sum: 0e1b316c2abb71f223268b67893bd6d5
+Description: apt-repo keyring
+
+Package: hotaisle
+Version: 3.0.2
+Architecture: amd64
+Maintainer: Hot Aisle <hello@hotaisle.ai>
+Installed-Size: 12572
+Homepage: https://github.com/hotaisle/hotaisle-cli
+Priority: optional
+Section: default
+Filename: pool/main/h/hotaisle/hotaisle_3.0.2_amd64.deb
+Size: 5062622
+SHA512: 648bb76b365e2fff581c18aec20492cca4c2af3b964dac1522633762ebb632525a12a0b6a5283815e37a501c545ac65475e919cce2e1805f75dd4148067c07f4
+SHA256: a55a03d16ef7b368f6f1abe27f9c39af106c5f3c4d817e3f655aea0261dfee64
+SHA1: 56b5430ce0afe11f2e92fb183a2354f040934e62
+MD5sum: 8df3195e67a211332012180c61b7be67
+Description: Hot Aisle CLI
+
 Package: hotaisle
 Version: 3.0.1
 Architecture: amd64
@@ -140,21 +172,5 @@ SHA512: c36c7c34b7ffb3a08c5075eee2e770200a0e5f3a785c536cefe1e0ff06325b67d444e35d
 SHA256: 8f3411abb8f98f43c540f02b836a17a9095bcde78f6659e9878958321de673d3
 SHA1: 886b9736bdfb80b30141bb1f9aa52bb87826416f
 MD5sum: 2cf5fc0c8dbb27f50b7e5d8ae878b292
-Description: Hot Aisle CLI
-
-Package: hotaisle
-Version: 0.10.5
-Architecture: amd64
-Maintainer: Hot Aisle <hello@hotaisle.ai>
-Installed-Size: 8688
-Homepage: https://github.com/hotaisle/hotaisle-cli
-Priority: optional
-Section: default
-Filename: pool/main/h/hotaisle/hotaisle_0.10.5_amd64.deb
-Size: 3678268
-SHA512: 2421aa61761166f8158597609d836d7d280fe1b8cb153b833a47d6f8de4bef6041655c03dc605e20599f8f57df66343b977c9c884a0a959f90823a4652c55067
-SHA256: 4f144e2641c0b044edc9e111e1265458fd722004ec9b7e6dc7ed142a3323078b
-SHA1: ec468e8eb049ad0c91e0154cca06d9071bdced3e
-MD5sum: 4f1892b662b1dfb732b91281b5293642
 Description: Hot Aisle CLI
 
